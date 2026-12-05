@@ -11,7 +11,7 @@ from PIL import ImageDraw, ImageFont
 
 import dissolve as dv
 
-st.set_page_config(page_title="塩の溶解セル・オートマトン", layout="wide")
+st.set_page_config(page_title="塩の溶解", layout="wide")
 K0 = dv.K0
 
 
@@ -78,7 +78,7 @@ C_SAT = "#e0955f"
 C_UNDIS = "#9aa0a6"
 
 # ================================================================ ヘッダ
-st.title("塩の溶解セル・オートマトン")
+st.title("塩の溶解")
 def wt(c_per100):
     """g / 水 100 g -> wt% (溶液全体に対する質量パーセント濃度)"""
     return c_per100 / (100.0 + c_per100) * 100.0
